@@ -1,0 +1,6 @@
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.6
+astropy>=5.0
+batman-package>=2.4
+jupyterlab>=3.0
