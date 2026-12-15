@@ -17,7 +17,7 @@ The notebook uses **synthetic data**, not observed TESS photometry of Wolf 359. 
 
 ## Scope and limitations
 
-This version demonstrates synthetic light-curve generation, detrending, BLS period searching, phase folding and BATMAN transit modelling. It does **not** implement an MCMC sampler, perform posterior sampling, or report MCMC-derived parameter estimates. `emcee` is therefore not listed as a dependency.
+This version demonstrates synthetic light-curve generation, detrending, BLS period searching, phase folding and BATMAN transit modelling. 
 
 ## Files
 
