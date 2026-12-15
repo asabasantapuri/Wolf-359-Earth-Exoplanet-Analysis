@@ -46,7 +46,3 @@ This version demonstrates synthetic light-curve generation, detrending, BLS peri
 ## Reproducibility
 
 The notebook uses a fixed NumPy random seed (`12345`) so the synthetic noise and flare generation are reproducible, subject to library-version differences.
-
-## Contribution and attribution
-
-Before making this repository public, review the source notebook's authorship and contribution information and ensure that any code, teaching materials, or datasets you did not independently create are appropriately acknowledged and that you have permission to redistribute them.
